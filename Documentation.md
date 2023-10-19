@@ -1,18 +1,21 @@
-Recommend a user with a set of movies that they might like by considering the movies they have liked in the past and also considering the movies liked by other users that have a similar taste like them.
+The application Recommends a user with a set of movies that they might like by considering the movies they have liked in the past and also considering the movies liked by other users that have a similar taste like them. There is also a comment section where the user can post their comments/views about the recommendation, these comments are taken by the system as a feedback a polarity analysis is performed on them - these comments(for each movie) along with their sentiment can be seen by a new user who is looking for recommendations.  
 
-Approaches:
-
-Content-Based
+# Approaches:
 
 Collaborative Filtering
 
-Item - Item Collaborative Filtering
+Cosine Similarity 
 
-User - user Collaborative Filtering
+VADER Sentiment Analysis 
 
-Our Approach There are two major approaches to implement recommendation systems: Content-Based and Collaborative Filtering. In Content-Based, we only consider the users’ past history and recommend movies from the genres that they have liked in the past. In this project, we have implemented Collaborative Filtering (CF). Collaborative filtering has two types: Item-Item CF and User-User CF. In Item-Item CF, we recommend the items that are most similar to the items liked by the user. Whereas, in User-User CF, we recommend the items liked by the users that are similar to the user we want to make a recommendation for.
+Our Approach There are three main parameters to implement recommendation systems: 'movie name', 'Genre', and 'rating' . The model performs collaborative filtering on the basis of 'movie name' and 'rating'. Also, maps the similar 'genre' movies using cosine similarity. The ratings given by the user are also mapped into the ratings database and these rating scores and are then reused to filter out movies for the next users. 
 
-Important Functions in the code : recommend(userID): This function takes userID as the input and correlates it with different items in the case of Item-Item Collaborative Filtering and correlates with different users in User-User Collaborative Filtering to provide the best movies possible for the given user ID.
+The approach also uses VADER(is a lexicon and rule-based sentiment analysis library that is specifically attuned to detecting sentiments from human-fed texts). We use this to catch sentiments from the comments that the users post. 
+
+Important Functions in the code 
+1) recommendForNewUser - This function takes fetches the movie(s), for which the user wants similar recommendations and using the above methodologies described, and returns a list of recommended movies. 
+
+2) getSentimentScores - This function accepts a piece of text as parameter and returns the sentiment of that text using VADER sentiment analysis as discussed above.  
 
 Use Cases : Based on the Genre(Content-Based) : Let’s consider Lisa’s favorite genre is Horror and she has watched Annabelle and The Conjuring. So, now Lisa would be getting suggestions IT, Us and Get Out which are of the same Genre.
 
