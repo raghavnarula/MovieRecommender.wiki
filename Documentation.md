@@ -17,14 +17,14 @@ Our Approach There are three main parameters to implement recommendation systems
 
 The approach also uses VADER(is a lexicon and rule-based sentiment analysis library that is specifically attuned to detecting sentiments from human-fed texts). We use this to catch sentiments from the comments that the users post. 
 
-**Important Functions in the code **
+## Important Functions in the code 
 ### 1) recommendForNewUser: 
 This function takes fetches the movie(s), for which the user wants similar recommendations and using the above methodologies described, and returns a list of recommended movies. 
 
 ### 2) getSentimentScores: 
 This function accepts a piece of text as parameter and returns the sentiment of that text using VADER sentiment analysis as discussed above.  
 
-**Important Classes in the code: **
+## Important Classes in the code
 ### 1) Search Class: 
 This class consists of a method resultsTop10, which returns the top 10 search results for the text the user is entering while searching for a movie in our recommender search bar. This uses another class method results - which initializes a set of visitedWords to keep track of movie titles already considered during the search. results itself uses startsWith and anywhere methods to implement the search functionality: 
 **startsWith: **This method takes a word as input and returns a list of movie titles that start with the given word. It converts both the input word and the movie titles to lowercase for a case-insensitive comparison.
