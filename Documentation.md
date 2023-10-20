@@ -1,3 +1,4 @@
+# Overview
 The application Recommends a user with a set of movies that they might like by considering the movies they have liked in the past and also considering the movies liked by other users that have a similar taste like them. There is also a comment section where the user can post their comments/views about the recommendation, these comments are taken by the system as a feedback a polarity analysis is performed on them - these comments(for each movie) along with their sentiment can be seen by a new user who is looking for recommendations.  
 
 # Methodology:
