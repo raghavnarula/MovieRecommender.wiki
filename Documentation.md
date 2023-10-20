@@ -12,7 +12,7 @@ In data analysis, cosine similarity is a measure of similarity between two non-z
 ## VADER Sentiment Analysis: 
 VADER(is a lexicon and rule-based sentiment analysis library that is specifically attuned to detecting sentiments from human-fed texts)
 
-## Approach
+# Approach
 Our Approach There are three main parameters to implement recommendation systems: 'movie name', 'Genre', and 'rating' . The model performs collaborative filtering on the basis of 'movie name' and 'rating'. Also, maps the similar 'genre' movies using cosine similarity. The ratings given by the user are also mapped into the ratings database and these rating scores and are then reused to filter out movies for the next users. 
 
 The approach also uses VADER(is a lexicon and rule-based sentiment analysis library that is specifically attuned to detecting sentiments from human-fed texts). We use this to catch sentiments from the comments that the users post. 
@@ -24,7 +24,7 @@ This function takes fetches the movie(s), for which the user wants similar recom
 ### 2) getSentimentScores: 
 This function accepts a piece of text as parameter and returns the sentiment of that text using VADER sentiment analysis as discussed above.  
 
-## Use Cases: 
+# Use Cases: 
 Based on the Genre(Content-Based) : Let’s consider Lisa’s favorite genre is Horror and she has watched Annabelle and The Conjuring. So, now Lisa would be getting suggestions IT, Us and Get Out which are of the same Genre.
 
 Based on the movie rating: Let’s consider Romeo has watched Seven and Shutter Island and he has rated both the movies 5/5. The Movie Database consists of : Seven - 5/5 Shutter Island - 5/5 The Prestige - 5/5 Inception - 5/5 Hitman - ⅖ So, according to the movie recommendation system, it uses Collaborative Filtering to get the movies from the database to get the movies which have a good rating and have been rated by a good number of users and then give the suggestion to Romeo with the movies : The Prestige, Inception.
