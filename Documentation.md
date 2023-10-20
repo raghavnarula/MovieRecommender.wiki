@@ -4,13 +4,13 @@ The application Recommends a user with a set of movies that they might like by c
 # Methodology:
 
 ## Collaborative Filtering: 
-Collaborative filtering is a technique that can filter out items that a user might like on the basis of reactions by similar users
+Collaborative filtering can filter out items that a user might like on the basis of reactions by similar users.
 
 ## Cosine Similarity:
-In data analysis, cosine similarity is a measure of similarity between two non-zero vectors defined in an inner product space.
+Cosine similarity is a measure of similarity between two non-zero vectors defined in an inner product space.
 
 ## VADER Sentiment Analysis: 
-VADER(is a lexicon and rule-based sentiment analysis library that is specifically attuned to detecting sentiments from human-fed texts)
+VADER is a lexicon and rule-based sentiment analysis library that is specifically attuned to detecting sentiments from human-fed texts. 
 
 # Approach
 Our Approach There are three main parameters to implement recommendation systems: 'movie name', 'Genre', and 'rating' . The model performs collaborative filtering on the basis of 'movie name' and 'rating'. Also, maps the similar 'genre' movies using cosine similarity. The ratings given by the user are also mapped into the ratings database and these rating scores and are then reused to filter out movies for the next users. 
