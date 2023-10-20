@@ -30,7 +30,7 @@ This class consists of a method resultsTop10, which returns the top 10 search re
 **startsWith: **This method takes a word as input and returns a list of movie titles that start with the given word. It converts both the input word and the movie titles to lowercase for a case-insensitive comparison.
 **anywhere: **This method takes a word and a set of visitedWords as inputs and returns a list of movie titles that contain the given word anywhere in their title, excluding those in the visitedWords set.
 
-2. Comment Class: 
+### 2. Comment Class: 
 This class appears to be a simple interface for retrieving and adding comments related to movies in a CSV file. It contains 2 methods which are frequently used: 
 **setComment:  ** this is used to insert comments to our comments database i.e. comment.csv file. While inserting the comment it calls getSentimentScores function decribed above to fetch the polarity of the comment. 
 **getComment:** this is user to fetch all the comments for a specified movie name, whenever the user wants to see the feedback for a particular movie. 
